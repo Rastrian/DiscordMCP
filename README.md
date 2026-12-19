@@ -1,5 +1,7 @@
 # Discord MCP Platform
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 A multi-server Discord control plane that exposes Discord operations as MCP tools, resources, and prompts for AI clients. Includes a built-in conversational AI agent that responds to Discord @mentions.
 
 ## What It Does
@@ -290,6 +292,6 @@ Python 3.12+ | FastAPI | MCP Python SDK | pydantic v2 | httpx | SQLAlchemy 2.x |
 
 ## License
 
-This project is licensed under the Apache License 2.0. See [LICENSE](./LICENSE) for details.
+This project is licensed under [MITNC-1.0](https://github.com/the-shop/mitnc) (MIT + NO CLAUDE) — MIT-style terms for everyone except Anthropic, PBC. See [LICENSE](./LICENSE) for details.
 
 Copyright 2026 Luis Gustavo Vaz <me@rastrian.dev>
